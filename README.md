@@ -8,7 +8,7 @@ BaldiZX is an unofficial, free single-player modification menu for the Steam ver
 **Platform:** Windows PC  
 **Status:** Public Beta  
 **Price:** Completely Free  
-**Developer:** Modder.ZX
+**Developer:** BEATGAMERyt
 
 ---
 
